@@ -115,4 +115,4 @@ Die Definition der Etikettenvorlagen erfolgt im SVG-Format. Dieses ist XML-basie
 ```
 
 Die Datei lässt sich in einem Internet-Browser anzeigen:
-![SVG-Datei im Browser](https://github.com/ubrostock/signaturetikettendruck.wiki/blob/master/images/ubr_magazin_svg.png)
+![SVG-Datei im Browser](https://raw.githubusercontent.com/wiki/ubrostock/signaturetikettendruck/images/ubr_magazin_svg.png)

@@ -1,4 +1,5 @@
 Die Konfiguration des Programmes muss vor dem Start erfolgen.
+
 Sie erfolgt in 2 Konfigurationsdateien, die im Format einer [Java-Properties-Datei](https://de.wikipedia.org/wiki/Java-Properties-Datei) geschrieben sind. Für die Etiketten dienen [SVG-Dateien](https://developer.mozilla.org/de/docs/Web/SVG) als Vorlage.
 
 _Änderungen an den Konfigurationsdateien werden erst nach einem erneuten Start des Programmes aktiviert._
@@ -20,7 +21,7 @@ Name                                | Wert
 `signed.printer.page.border.right`  | rechter Rand in mm
 
 ## Konfiguration des Programms
-Die Konfiguration erfolgt in der Datei `signed_cfg.properties. Folgende Properties stehen zur Verfügung:
+Die Konfiguration erfolgt in der Datei `signed_cfg.properties`. Folgende Properties stehen zur Verfügung:
 
 ### Allgemeines
 Name                                | Wert

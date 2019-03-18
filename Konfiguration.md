@@ -51,9 +51,9 @@ Für die weitere Konfiguration ist ein grundlegendes Verständnis von Regulären
 ### Templates
 Es können mehrere Etikettenvorlagen verwendet werden. Die Auswahl erfolgt über Reguläre Ausdrücke, die der Reihe nach auf die Signatur angewendet werden. Wird kein Regulärer Ausdruck angegeben, erscheint die Vorlage in der Auswahlbox innerhalb der Anwendung und kann von Hand ausgewählt werden.
 
-Name                                     | Wert
------------------------------------------|--------------------------------------------------------------------
-signed.template.pattern.${num}.${kürzel} | ein Regulärer Ausdruck, der den Aufbau der Signatur beschreibt, für die das Etikett verwendet werden soll. <br> `${num}` legt die Reihenfolge fest, in der die Regulären Ausdrücke getestet werden sollen. <br> `${kürzel}` ist die ID des Etiketts, die im weiteren Verlauf der Konfiguration für das Etikett verwendet werden soll.
+Name                                       | Wert
+-------------------------------------------|--------------------------------------------------------------------
+`signed.template.pattern.${num}.${kürzel}' | ein Regulärer Ausdruck, der den Aufbau der Signatur beschreibt, für die das Etikett verwendet werden soll. <br> `${num}` legt die Reihenfolge fest, in der die Regulären Ausdrücke getestet werden sollen. <br> `${kürzel}` ist die ID des Etiketts, die im weiteren Verlauf der Konfiguration für das Etikett verwendet werden soll.
 
 #### Beispiel:
 ``` text
@@ -69,6 +69,7 @@ Die Signatur wird mittels Regulärer Ausdrücke in verschiedene Bestandteile zer
 Als Eingabe für den Regulären Ausdruck wird die Pica3-Notation: `!Standort!Signatur´ verwendet.
 
 Für die Konfiguration des Etiketts stehen folgende Properties zur Verfügung:
+
 Name                                     | Wert
 -----------------------------------------|--------------------------------------------------------------------
 signed.label.${kürzel}.name 	         | der Name des Etiketts, der in der Anwendung angezeigt wird.<br> `${kürzel}` ist eine der IDs die zuvor definiert worden sind.

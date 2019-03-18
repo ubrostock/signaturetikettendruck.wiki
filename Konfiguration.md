@@ -53,7 +53,7 @@ Es können mehrere Etikettenvorlagen verwendet werden. Die Auswahl erfolgt über
 
 Name                                       | Wert
 -------------------------------------------|--------------------------------------------------------------------
-`signed.template.pattern.${num}.${kürzel}' | ein Regulärer Ausdruck, der den Aufbau der Signatur beschreibt, für die das Etikett verwendet werden soll. <br> `${num}` legt die Reihenfolge fest, in der die Regulären Ausdrücke getestet werden sollen. <br> `${kürzel}` ist die ID des Etiketts, die im weiteren Verlauf der Konfiguration für das Etikett verwendet werden soll.
+`signed.template.pattern.${num}.${kürzel}` | ein Regulärer Ausdruck, der den Aufbau der Signatur beschreibt, für die das Etikett verwendet werden soll. <br> `${num}` legt die Reihenfolge fest, in der die Regulären Ausdrücke getestet werden sollen. <br> `${kürzel}` ist die ID des Etiketts, die im weiteren Verlauf der Konfiguration für das Etikett verwendet werden soll.
 
 #### Beispiel:
 ``` text
@@ -72,10 +72,10 @@ Für die Konfiguration des Etiketts stehen folgende Properties zur Verfügung:
 
 Name                                     | Wert
 -----------------------------------------|--------------------------------------------------------------------
-signed.label.${kürzel}.name 	         | der Name des Etiketts, der in der Anwendung angezeigt wird.<br> `${kürzel}` ist eine der IDs die zuvor definiert worden sind.
-signed.label.${kürzel}.templatefile 	 | der Dateiname der SVG-Datei, die das Layout des Etiketts beschreibt.
-signed.label.${kürzel}.noprint 	         | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: verwende die Klasse `noprint` in der SVG-Datei_
-signed.label.${kürzel}.regex             | Regulärer Ausdruck, der die komplette Signatur beschreibt. Teile die im Etikett gedruckt werden sollen, werden als Named Capturing Group `(?<name>...)` gekennzeichnet.
+`signed.label.${kürzel}.name` 	         | der Name des Etiketts, der in der Anwendung angezeigt wird.<br> `${kürzel}` ist eine der IDs die zuvor definiert worden sind.
+`signed.label.${kürzel}.templatefile` 	 | der Dateiname der SVG-Datei, die das Layout des Etiketts beschreibt.
+`signed.label.${kürzel}.noprint` 	         | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: verwende die Klasse `noprint` in der SVG-Datei_
+`signed.label.${kürzel}.regex`             | Regulärer Ausdruck, der die komplette Signatur beschreibt. Teile die im Etikett gedruckt werden sollen, werden als Named Capturing Group `(?<name>...)` gekennzeichnet.
 
 #### Beispiel
 ``` text
@@ -115,3 +115,4 @@ Die Definition der Etikettenvorlagen erfolgt im SVG-Format. Dieses ist XML-basie
 ```
 
 Die Datei lässt sich in einem Internet-Browser anzeigen:
+![SVG-Datei im Browser](https://github.com/ubrostock/signaturetikettendruck.wiki/blob/master/images/ubr_magazin_svg.png)

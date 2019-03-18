@@ -1,5 +1,3 @@
-# Signaturetikettendruck
-
 ## Allgemeines
 
 Die Software "Signaturetikettendruck" kann für das Erstellen von Signaturetiketten für Bücher und Medien verwendet werden. Das Layout des Etikettes ist frei gestaltbar, die Daten (Signaturtext) werden aus dem Katalog ausgelesen und können vor dem Ausdrucken in einer Eingabemaske korrigiert werden.

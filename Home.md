@@ -17,6 +17,10 @@ Die Konfiguration erfolgt via Java-Properties-Dateien.
 Das Layout der Etiketten wird im [SVG-Format beschrieben](https://developer.mozilla.org/de/docs/Web/SVG). SVG-Dateien lassen sich in jedem Internet-Browser anzeigen.
 
 
+## Installation und Start
+siehe [hier](https://github.com/ubrostock/signaturetikettendruck/wiki/Installation-und-Start)
 
+## Konfiguration
+siehe [hier](https://github.com/ubrostock/signaturetikettendruck/wiki/Konfiguration)
 
 

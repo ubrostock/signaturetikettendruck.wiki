@@ -88,7 +88,7 @@ signed.label.mag.regex        =^([!].*[!])(?<zeile1>[A-Za-z0-9]+)\\s?(?<zeile2>[
 
 ## Etikettenvorlagen
 
-Die Definition der Etikettenvorlagen erfolgt im SVG-Format. Dieses ist XML-basiert und kann daher mit einem beliebigen Texteditor bearbeitet werden. Außerdem lassen sich SVG-Dateien direkt im Internet Browser anzeigen, um die Konfiguration direkt überprüfen zu können.
+Die Definition der Etikettenvorlagen erfolgt im SVG-Format. Dieses ist XML-basiert und kann daher mit einem beliebigen Texteditor bearbeitet werden. Außerdem lassen sich SVG-Dateien direkt im Webbrowser anzeigen, um die Konfiguration direkt überprüfen zu können.
 * Über das ID-Attribut von `<text>` oder `<tspan>`-Elementen kann das Programm die Stellen erkennen, an denen dynamisch Texte ersetzen werden müssen. Die Textdaten in diesen Elementen dienen zur Orientierung beim Erstellen der Vorlage. Sie werden durch das Programm automatisch gelöscht.
 * Durch setzen des Attributes `class="noprint"` könne bestimmte Elemente (z.B. der Rand) von der Ausgabe auf dem Drucker ausgeschlossen werden. Sie werden dann lediglich in der Vorschau angezeigt.
 * Durch setzen des Attributes `aria-label=Bezeichnung` kann der Feldname definiert werden, wie er in der Eingabemaske angezeigt werden soll.
@@ -115,5 +115,5 @@ Die Definition der Etikettenvorlagen erfolgt im SVG-Format. Dieses ist XML-basie
 </svg>
 ```
 
-Die Datei lässt sich in einem Internet-Browser anzeigen:
+Die Datei lässt sich in einem Webbrowser anzeigen:
 ![SVG-Datei im Browser](https://raw.githubusercontent.com/wiki/ubrostock/signaturetikettendruck/images/ubr_magazin_svg.png)

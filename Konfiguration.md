@@ -47,7 +47,7 @@ signed.xpath.object.location      =./pica:subfield[@code='f']
 signed.xpath.object.loanindicator =./pica:subfield[@code='d']
 ```
 	
-Für die weitere Konfiguration ist ein grundlegendes Verständnis von Regulären Ausdrücken notwendig. Die Syntax findet man u.a. in der Java-Dokumentation zur Klasse [Pattern](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html). _Zu beachten ist, dass `\` in Properties-Dateien als `\\` geschrieben werden._
+Für die weitere Konfiguration ist ein grundlegendes Verständnis von Regulären Ausdrücken notwendig. Die Syntax findet man u.a. in der Java-Dokumentation zur Klasse [Pattern](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html).<br> _Zu beachten ist, dass `\` in Properties-Dateien als `\\` geschrieben werden._
 
 ### Templates
 Es können mehrere Etikettenvorlagen verwendet werden. Die Auswahl erfolgt über Reguläre Ausdrücke, die der Reihe nach auf die Signatur angewendet werden. Wird kein Regulärer Ausdruck angegeben, erscheint die Vorlage in der Auswahlbox innerhalb der Anwendung und kann von Hand ausgewählt werden.

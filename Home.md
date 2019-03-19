@@ -14,7 +14,7 @@ Die Konfiguration erfolgt via Java-Properties-Dateien.
 Über (Java-) Reguläre Ausdrücke werden die Bestandteile einer Signatur ermittelt, die auf dem Etikett gedruckt werden sollen. Zum Testen/Schreiben von Regulären finden sich im Internet verschiedene Online-Tools, wie z.B. der [Java Regular Expression Tester](https://www.freeformatter.com/java-regex-tester.html).
 
 #### SVG-Format
-Das Layout der Etiketten wird im [SVG-Format beschrieben](https://developer.mozilla.org/de/docs/Web/SVG). SVG-Dateien lassen sich in jedem Internet-Browser anzeigen.
+Das Layout der Etiketten wird im [SVG-Format beschrieben](https://developer.mozilla.org/de/docs/Web/SVG). SVG-Dateien lassen sich in jedem Webbrowser anzeigen.
 
 
 ## Installation und Start

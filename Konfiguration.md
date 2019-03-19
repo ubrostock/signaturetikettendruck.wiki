@@ -67,7 +67,7 @@ signed.template.pattern.04.son=
 ### Etiketten
 
 Die Signatur wird mittels Regulärer Ausdrücke in verschiedene Bestandteile zerlegt. Diese Teile werden dann bestimmten Elementen in der Vorlagendatei zugewiesen.
-Als Eingabe für den Regulären Ausdruck wird die Pica3-Notation: `!Standort!Signatur´ verwendet.
+Als Eingabe für den Regulären Ausdruck wird die Pica3-Notation: `!Standort!Signatur` verwendet.
 
 Für die Konfiguration des Etiketts stehen folgende Properties zur Verfügung:
 

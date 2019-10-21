@@ -1,4 +1,6 @@
-Das Programm muss nicht installiert werden. Entpacken Sie einfach die Zip-Datei in einen beliebigen Ordner.
+Das Programm muss nicht installiert werden. 
+Laden Sie die neueste Version herunter: https://github.com/ubrostock/signaturetikettendruck/releases
+und entpacken Sie einfach die Zip-Datei in einen beliebigen Ordner.
 
 ## Java Runtime Environment
 Zum Ausführen des Programms benötigen Sie mindestens eine Java-Runtime-Environment in der Version 8.

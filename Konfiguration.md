@@ -27,6 +27,7 @@ Die Konfiguration erfolgt in der Datei `signed_cfg.properties`. Folgende Propert
 Name                                | Wert
 ------------------------------------|--------------------------------------------------------------------
 `signed.application.title`          | Name des Programms, der oben in der Titelzeile angezeigt wird.
+`signed.application.1stbarcode`     | erster Barcode der beim Programmstart automatisch übernommen wird.
 `signed.sru.url`                    | Link zur SRU-Schnittstelle. <br> Der Platzhalter `${barcode}` wird zur Laufzeit mit dem zu suchenden Barcode ersetzt.
 `signed.loanindicator.${code}`      | Text für die Anzeige des Ausleihindikators. <br>${code} enthält die ID des Ausleihindikators.
 `signed.xpath.object`               | XPath-Ausdruck des Signatur-Feldes im PicaXML-Datensatz.
@@ -75,8 +76,8 @@ Name                                     | Wert
 -----------------------------------------|--------------------------------------------------------------------
 `signed.label.${kürzel}.name` 	         | der Name des Etiketts, der in der Anwendung angezeigt wird.<br> `${kürzel}` ist eine der IDs die zuvor definiert worden sind.
 `signed.label.${kürzel}.templatefile` 	 | der Dateiname der SVG-Datei, die das Layout des Etiketts beschreibt.
-`signed.label.${kürzel}.noprint` 	         | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: verwende die Klasse `noprint` in der SVG-Datei_
-`signed.label.${kürzel}.regex`             | Regulärer Ausdruck, der die komplette Signatur beschreibt. Teile die im Etikett gedruckt werden sollen, werden als Named Capturing Group `(?<name>...)` gekennzeichnet.
+`signed.label.${kürzel}.noprint` 	     | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: verwende die Klasse `noprint` in der SVG-Datei_
+`signed.label.${kürzel}.regex`           | Regulärer Ausdruck, der die komplette Signatur beschreibt. Teile die im Etikett gedruckt werden sollen, werden als Named Capturing Group `(?<name>...)` gekennzeichnet.
 
 #### Beispiel
 ``` text
@@ -88,10 +89,10 @@ signed.label.mag.regex        =^([!].*[!])(?<zeile1>[A-Za-z0-9]+)\\s?(?<zeile2>[
 
 ## Etikettenvorlagen
 
-Die Definition der Etikettenvorlagen erfolgt im SVG-Format. Dieses ist XML-basiert und kann daher mit einem beliebigen Texteditor bearbeitet werden. Außerdem lassen sich SVG-Dateien im Webbrowser anzeigen, um die Konfiguration überprüfen zu können.
+Die Definition der Etikettenvorlagen erfolgt im [SVG-Format](https://developer.mozilla.org/de/docs/Web/SVG). Dieses ist XML-basiert und kann daher mit einem beliebigen Texteditor bearbeitet werden. Außerdem lassen sich SVG-Dateien im Webbrowser anzeigen, um die Konfiguration überprüfen zu können.
 * Über das ID-Attribut von `<text>` oder `<tspan>`-Elementen kann das Programm die Stellen erkennen, an denen dynamisch Texte ersetzen werden müssen. Die Textdaten in diesen Elementen dienen zur Orientierung beim Erstellen der Vorlage. Sie werden durch das Programm automatisch gelöscht.
-* Durch setzen des Attributes `class="noprint"` könne bestimmte Elemente (z.B. der Rand) von der Ausgabe auf dem Drucker ausgeschlossen werden. Sie werden dann lediglich in der Vorschau angezeigt.
-* Durch setzen des Attributes `aria-label=Bezeichnung` kann der Feldname definiert werden, wie er in der Eingabemaske angezeigt werden soll.
+* Durch Setzen des Attributes `class="noprint"` könne bestimmte Elemente (z.B. der Rand) von der Ausgabe auf dem Drucker ausgeschlossen werden. Sie werden dann lediglich in der Vorschau angezeigt.
+* Durch Setzen des Attributes `aria-label="Bezeichnung"` kann der Feldname definiert werden, wie er in der Eingabemaske angezeigt werden soll.
 
 
 #### Beispiel `ubr_magazin.svg`:

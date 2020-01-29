@@ -76,7 +76,7 @@ Name                                     | Wert
 -----------------------------------------|--------------------------------------------------------------------
 `signed.label.${kürzel}.name` 	         | der Name des Etiketts, der in der Anwendung angezeigt wird.<br> `${kürzel}` ist eine der IDs die zuvor definiert worden sind.
 `signed.label.${kürzel}.templatefile` 	 | der Dateiname der SVG-Datei, die das Layout des Etiketts beschreibt.
-`signed.label.${kürzel}.noprint` 	     | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: verwende die Klasse `noprint` in der SVG-Datei_
+`signed.label.${kürzel}.noprint` 	     | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: Verwenden Sie die Klasse `noprint` in der SVG-Datei_
 `signed.label.${kürzel}.regex`           | Regulärer Ausdruck, der die komplette Signatur beschreibt. Teile die im Etikett gedruckt werden sollen, werden als Named Capturing Group `(?<name>...)` gekennzeichnet.
 
 #### Beispiel

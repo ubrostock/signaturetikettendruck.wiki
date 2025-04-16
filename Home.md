@@ -5,7 +5,7 @@ Die Software "Signaturetikettendruck" kann für das Erstellen von Signaturetiket
 
 ## Technologien
 #### Java
-Das Programm wurde in Java entwickelt. Zum Ausführen wird mindestens eine [Java Runtime Environment](https://jdk.java.net/) Version 8 benötigt.
+Das Programm wurde in Java entwickelt. Zum Ausführen wird mindestens eine [Java Runtime Environment](https://jdk.java.net/) Version 11 benötigt.
 
 #### Java-Properties
 Die Konfiguration erfolgt via Java-Properties-Dateien.

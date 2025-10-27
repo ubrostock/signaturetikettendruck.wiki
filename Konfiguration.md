@@ -19,6 +19,7 @@ Name                                | Wert
 `signed.printer.page.border.left`   | linker Rand in mm
 `signed.printer.page.border.bottom` | unterer Rand in mm
 `signed.printer.page.border.right`  | rechter Rand in mm
+`signed.printer.rotation`           | Drehung der Ausgabe (Werte: `0`, `90`, `180`, `270`) 
 
 ## Konfiguration des Programms
 Die Konfiguration erfolgt in der Datei `signed_cfg.properties`. Folgende Properties stehen zur Verfügung:
@@ -78,6 +79,7 @@ Name                                     | Wert
 `signed.label.${kürzel}.templatefile` 	 | der Dateiname der SVG-Datei, die das Layout des Etiketts beschreibt.
 `signed.label.${kürzel}.noprint` 	     | Liste von Elementen in der SVG-Datei, die nur angezeigt, aber nicht gedruckt werden sollen (z.B. Rahmen). <br>_Veraltet: Verwenden Sie die Klasse `noprint` in der SVG-Datei_
 `signed.label.${kürzel}.regex`           | Regulärer Ausdruck, der die komplette Signatur beschreibt. Teile die im Etikett gedruckt werden sollen, werden als Named Capturing Group `(?<name>...)` gekennzeichnet.
+`signed.label.${kürzel}.line.${line_id}.replace.${alt}=${new}` | ersetzt den Wert `${old}` durch `${new}` in der Zeile `${line_id}` im Etikett `${kürzel}`
 
 #### Beispiel
 ``` text
